@@ -1,6 +1,4 @@
-Welcome to the chopchop-node wiki!
-
-0. 서버 설정
+# 0. 서버 설정
 
 | key | value |
 |---|---|

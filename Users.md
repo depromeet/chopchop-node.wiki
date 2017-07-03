@@ -10,6 +10,19 @@
 
 ## 1-1 회원 추가
 비회원은 카카오 / 페이스북 / 로컬 회원가입을 한다. 
+
 ```
 POST /users
+```
+
+### Request
+```
+{
+  "tokenid": (string) 카카오, 페이스북 토큰, 
+  "name": (string) 이름, 
+  "nickname": (string) 닉네임, 
+  "email": (string) 이메일, 
+  "password": (string) 비밀번호, 
+  "source": (string) 'direct' | 'kakao' | 'facebook'
+}
 ```

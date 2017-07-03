@@ -7,3 +7,6 @@
 | /users | GET  | 회원 조회 |
 | /users/login | POST | 로그인 |
 | /users/logout | POST | 로그아웃 |
+
+## 1-1 회원 추가
+비회원은 카카오 / 페이스북 / 로컬 회원가입을 한다. 

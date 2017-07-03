@@ -36,11 +36,15 @@ POST /users
     "user_id": (string) user_id
   }
 }
+```
+```
 400 : 필드 값이 맞지 않음
 {
   "status": "Failure",
   "message": "",
 }
+```
+```
 500 : Internal Server Error
 {
   "status": "Error",

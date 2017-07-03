@@ -26,3 +26,24 @@ POST /users
   "source": (string) 'direct' | 'kakao' | 'facebook'
 }
 ```
+### Response
+```
+200 : OK
+{
+  "status": "Success", 
+  "message": "signed up successfully"
+  "values": {
+    "user_id": (string) user_id
+  }
+}
+400 : 필드 값이 맞지 않음
+{
+  "status": "Failure",
+  "message": "",
+}
+500 : Internal Server Error
+{
+  "status": "Error",
+  "message": (string)
+}
+```

@@ -20,7 +20,7 @@ POST /users
 {
   "tokenid": (string) 카카오, 페이스북 토큰, 
   "name": (string) 이름, 
-  ("nickname": (string) 닉네임, )
+  "nickname": (string) 닉네임, 
   "email": (string) 이메일, 
   "password": (string) 비밀번호, 
   "source": (string) 'direct' | 'kakao' | 'facebook'
